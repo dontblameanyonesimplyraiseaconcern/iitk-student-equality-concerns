@@ -1,6 +1,6 @@
 # 👋Hi Everyone...! (About UG–PG Discrimination at IIT Kanpur)
 
-I am a first-year M.Tech student at IIT Kanpur from the Y26 batch. When I joined IITK I was genuinely excited to explore the different opportunities that the institute offers. During my B.Tech I could not participate in many social activities or explore different clubs because of various limitations. So when I came here I wanted to make the most of these two years.
+I am a first-year PG student at IIT Kanpur from the Y26 batch. When I joined IITK I was genuinely excited to explore the different opportunities that the institute offers. During my B.Tech I could not participate in many social activities or explore different clubs because of various limitations. So when I came here I wanted to make the most of these two years.
 
 From the beginning I have been actively involved in different clubs and activities because I genuinely enjoy working with people and contributing to things beyond academics. However I have noticed something that I feel needs to be discussed. PG students often get less involved in clubs and other activities because of academic pressure and limited time. It is not that they lack interest or enthusiasm. Sometimes they had come with different mindset and limited to time.Since I have been part of 2/3 clubs at IITK but involved in other activies too. I would like to share one experience that made me feel disappointed and raised serious questions in my mind about the UG–PG gap.
 
